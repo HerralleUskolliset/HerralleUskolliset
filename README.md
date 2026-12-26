@@ -34,7 +34,7 @@ Mi proyecto principal es **Univara**, una app que permite duplicar aplicaciones 
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=HerralleUskolliset&repo=univara-releases&theme=tokyonight&hide_border=true&bg_color=0a100d&title_color=39ff88&icon_color=39ff88&text_color=d7ffe5" alt="Univara releases repository" />
 </a>
 
-**Univara `2026.12.25`** · `versionCode 45` · Android
+**Univara `2026.12.25`** · `versionCode 46` · Android
 
 [Ver releases](https://github.com/HerralleUskolliset/univara-releases/releases) ·
 [Descargar APK](https://github.com/HerralleUskolliset/univara-releases/releases/download/2026.12.25/Univara.apk)
