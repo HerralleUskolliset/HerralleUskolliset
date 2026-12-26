@@ -40,7 +40,7 @@
 <g class="mono">
 <text x="590" y="112" class="title">KLsbalxark@github</text><line class="line" x1="590" y1="128" x2="1128" y2="128"/>
 <text x="590" y="166" class="key">Role:</text><text x="760" y="166" class="val">Android developer</text>
-<text x="590" y="202" class="key">Brand:</text><text x="760" y="202" class="val">Creator of KRAX Labs</text>
+<text x="590" y="202" class="key">Brand:</text><text x="760" y="202" class="val">Creator of Herralle uskolliset</text>
 <text x="590" y="238" class="key">Project:</text><text x="760" y="238" class="val">Univara</text>
 <text x="590" y="274" class="key">Univara:</text><text x="760" y="274" class="val">duplicate apps, infinitely</text>
 <text x="590" y="310" class="key">Stack:</text><text x="760" y="310" class="val">Android · Gradle · Git</text>
@@ -49,6 +49,6 @@
 </g>
 <g><rect x="590" y="408" width="26" height="18" rx="4" fill="#20242a"/><rect x="626" y="408" width="26" height="18" rx="4" fill="#ff6b6b"/><rect x="662" y="408" width="26" height="18" rx="4" fill="#ffd93d"/><rect x="698" y="408" width="26" height="18" rx="4" fill="#6bcb77"/><rect x="734" y="408" width="26" height="18" rx="4" fill="#4d96ff"/><rect x="770" y="408" width="26" height="18" rx="4" fill="#9b5de5"/><rect x="806" y="408" width="26" height="18" rx="4" fill="#00c2a8"/><rect x="842" y="408" width="26" height="18" rx="4" fill="#f1fa8c"/></g>
 <text x="54" y="438" class="mono muted">┌─(KLsbalxark@github)-[~]</text>
-<g class="mono"><text x="54" y="468" class="prompt">└─</text><g class="role r0"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Android Developer</text><rect x="309" y="450" width="9" height="20" class="cursor"/></g><g class="role r1"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Creator of KRAX Labs</text><rect x="320" y="450" width="9" height="20" class="cursor"/></g><g class="role r2"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Building useful apps</text><rect x="342" y="450" width="9" height="20" class="cursor"/></g><g class="role r3"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Open-source learner</text><rect x="331" y="450" width="9" height="20" class="cursor"/></g></g>
+<g class="mono"><text x="54" y="468" class="prompt">└─</text><g class="role r0"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Android Developer</text><rect x="309" y="450" width="9" height="20" class="cursor"/></g><g class="role r1"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Creator of Herralle uskolliset</text><rect x="430" y="450" width="9" height="20" class="cursor"/></g><g class="role r2"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Building useful apps</text><rect x="342" y="450" width="9" height="20" class="cursor"/></g><g class="role r3"><text x="92" y="468" class="prompt">$</text><text x="112" y="468" class="typing">Open-source learner</text><rect x="331" y="450" width="9" height="20" class="cursor"/></g></g>
 <rect class="scan" x="20" y="0" width="1160" height="54"/>
 </svg>
