@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/terminal.svg" alt="KLsbalxark — Android developer and creator of KRAX Labs" width="100%" />
+<img src="./assets/terminal.svg" alt="KLsbalxark — Android developer and creator of Herralle uskolliset" width="100%" />
 
 <br />
 
@@ -20,7 +20,7 @@
 
 ### `$ whoami`
 
-Soy **KLsbalxark**, desarrollador Android y creador de **KRAX Labs**. Me gusta crear apps gratuitas, útiles y directas — sin complicar lo que puede ser simple.
+Soy **KLsbalxark**, desarrollador Android y creador de **Herralle uskolliset**. Me gusta crear apps gratuitas, útiles y directas — sin complicar lo que puede ser simple.
 
 Mi proyecto principal es **Univara**, una app que permite duplicar aplicaciones infinitamente dentro de la propia app.
 
